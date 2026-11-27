@@ -1,0 +1,18 @@
+name = "gemiai"
+main = "functions/worker.ts"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = [
+  "/",
+  "/index.html",
+  "/api/*",
+  "/health",
+  "/robots.txt",
+  "/sitemap.xml",
+  "/llms.txt",
+  "/.well-known/ard.json"
+]

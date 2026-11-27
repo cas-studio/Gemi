@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neon Dash</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Start screen -->
+  <div id="overlay-start" class="overlay">
+    <h1>Neon Dash</h1>
+    <p>Steer the car with ← → arrows or swipe left/right.</p>
+    <p>Press <strong>Space</strong> or tap to start.</p>
+  </div>
+
+  <!-- Game over screen -->
+  <div id="overlay-gameover" class="overlay hidden">
+    <h1>Game Over</h1>
+    <p id="finalScore"></p>
+    <p id="highScore"></p>
+    <button id="restartBtn">Restart</button>
+  </div>
+
+  <!-- Score HUD -->
+  <div id="hud" class="hud hidden">
+    <span id="score">0</span>
+    <span id="highScoreDisplay"></span>
+  </div>
+
+  <script src="src/game.js" type="module"></script>
+</body>
+</html>

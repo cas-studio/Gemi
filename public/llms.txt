@@ -1,0 +1,16 @@
+# Gemi AI
+
+> Fast, intelligent mobile-first AI assistant for conversation, coding, debugging, interactive quizzes, writing, and live voice interaction.
+
+## Public Pages
+- [Home & Chat Workspace](https://ais-pre-pz6ep4h7uze56jw2ps4x66-264013010481.asia-southeast1.run.app/): Main Gemi AI interactive mobile and desktop web workspace.
+- [Agentic Resource Discovery](https://ais-pre-pz6ep4h7uze56jw2ps4x66-264013010481.asia-southeast1.run.app/.well-known/ard.json): ARD v0.91 manifest describing Gemi AI capabilities.
+- [XML Sitemap](https://ais-pre-pz6ep4h7uze56jw2ps4x66-264013010481.asia-southeast1.run.app/sitemap.xml): Search engine sitemap for Gemi AI.
+
+## Capabilities
+- Real-time streaming AI chat and Q&A
+- Interactive in-chat subject quizzes with instant feedback and explanations
+- Code writing, debugging, refactoring, and live HTML/JS preview
+- Voice dictation, customizable wake word, and interactive voice dialogue
+- Web search grounding and deep reasoning modes
+- Light and dark themes with mobile PWA support

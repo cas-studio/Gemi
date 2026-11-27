@@ -1,0 +1,6 @@
+{
+  "name": "neo bot",
+  "description": "Gemi AI — fast, intelligent, ultra-smooth AI assistant with real-time streaming chat, coding, voice dialogue, and inline image generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

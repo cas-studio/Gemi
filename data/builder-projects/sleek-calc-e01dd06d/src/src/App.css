@@ -1,0 +1,10 @@
+/* Global styles for Sleek Calc */
+.app {
+  background: #000000; /* pure black background */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff; /* ensure text is visible on black */
+  font-family: Arial, Helvetica, sans-serif;
+}

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <title>Gemi AI – Fast Mobile AI Assistant for Chat &amp; Coding</title>
+    <meta name="description" content="Chat, code, debug, write, and talk in real time with Gemi AI — a fast, responsive mobile-first AI assistant with live streaming and voice dialogue." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Gemi AI – Fast Mobile AI Assistant for Chat &amp; Coding" />
+    <meta property="og:description" content="Chat, code, debug, write, and talk in real time with Gemi AI — a fast, responsive mobile-first AI assistant with live streaming and voice dialogue." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Gemi AI" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gemi AI – Fast Mobile AI Assistant for Chat &amp; Coding" />
+    <meta name="twitter:description" content="Chat, code, debug, write, and talk in real time with Gemi AI — a fast, responsive mobile-first AI assistant." />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="ard" href="/.well-known/ard.json" />
+    <meta name="theme-color" content="#f0f4f9" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Gemi AI" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="icon" type="image/svg+xml" href="/gemini-sparkle.svg" />
+    <link rel="alternate icon" type="image/png" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional"
+        rel="stylesheet"
+      />
+    </noscript>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Gemi AI",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "All",
+        "description": "Fast mobile-first AI assistant for real-time streaming chat, coding, debugging, writing, and live voice conversations.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
+    </script>
+  </head>
+  <body class="bg-[#f0f4f9] text-[#1f1f1f] font-sans antialiased selection:bg-[#a8c7fa]/30 selection:text-[#1f1f1f] min-h-screen">
+    <div id="root">
+      <div class="h-screen w-screen overflow-hidden bg-[#f0f4f9] text-[#1f1f1f] flex flex-col relative">
+        <div class="h-[100dvh] w-screen overflow-hidden flex flex-col justify-center items-center font-sans relative bg-[#f0f4f9]/90">
+          <div class="w-full h-full sm:max-w-[430px] sm:max-h-[890px] sm:rounded-[44px] sm:border-[8px] sm:shadow-[0_25px_60px_-15px_rgba(0,0,0,0.7)] flex flex-col relative overflow-hidden bg-[#ffffff]/88 text-[#1f1f1f] sm:border-[#e3e3e3]">
+            <header class="px-4 pt-[max(12px,env(safe-area-inset-top))] pb-2 flex items-center justify-between shrink-0 z-30 select-none">
+              <div class="w-11 h-11 rounded-full flex items-center justify-center bg-white/95 border border-black/[0.06] text-[#1f1f1f] shadow-[0_2px_10px_rgba(0,0,0,0.06)]">
+                <span class="flex flex-col items-start gap-[5px]">
+                  <span class="w-[17px] h-[2px] rounded-full bg-[#1f1f1f]"></span>
+                  <span class="w-[11px] h-[2px] rounded-full bg-[#1f1f1f]"></span>
+                </span>
+              </div>
+              <div></div>
+              <div class="w-11 h-11 rounded-full flex items-center justify-center bg-white/95 border border-black/[0.06] text-[#1f1f1f] shadow-[0_2px_10px_rgba(0,0,0,0.06)]">
+                <svg viewBox="0 0 24 24" fill="none" class="w-[19px] h-[19px]" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3a9 9 0 1 0 8.39 12.26" stroke-dasharray="3.2 2.4"></path>
+                  <path d="M5.6 18.4 4 21l2.8-.9"></path>
+                  <path d="M16.5 4.2a9 9 0 0 1 4.3 6.3"></path>
+                </svg>
+              </div>
+            </header>
+            <main class="flex-1 overflow-y-auto px-4 flex flex-col relative z-10">
+              <div class="flex-1 flex flex-col justify-between pb-2">
+                <div class="flex-1 flex flex-col items-center justify-center py-6">
+                  <div class="relative inline-flex flex-col items-center justify-center select-none shrink-0" style="width:108px;height:134px">
+                    <svg viewBox="0 0 120 120" width="108" height="108" class="overflow-visible block" aria-hidden="true">
+                      <defs>
+                        <radialGradient id="orb-body-pre" cx="36%" cy="28%" r="68%" fx="32%" fy="24%">
+                          <stop offset="0%" stop-color="#52525b" />
+                          <stop offset="22%" stop-color="#27272a" />
+                          <stop offset="55%" stop-color="#09090b" />
+                          <stop offset="88%" stop-color="#020203" />
+                          <stop offset="100%" stop-color="#18181b" />
+                        </radialGradient>
+                        <radialGradient id="orb-shine-pre" cx="34%" cy="22%" r="36%">
+                          <stop offset="0%" stop-color="rgba(255,255,255,0.28)" />
+                          <stop offset="60%" stop-color="rgba(255,255,255,0.05)" />
+                          <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+                        </radialGradient>
+                      </defs>
+                      <circle cx="60" cy="60" r="56" fill="url(#orb-body-pre)" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1.2" />
+                      <ellipse cx="46" cy="34" rx="28" ry="18" fill="url(#orb-shine-pre)" />
+                      <rect x="44" y="45" width="10" height="20" rx="5" ry="5" fill="#ffffff" />
+                      <rect x="66" y="45" width="10" height="20" rx="5" ry="5" fill="#ffffff" />
+                    </svg>
+                    <div class="rounded-full pointer-events-none" style="width:69px;height:11px;margin-top:9px;background:radial-gradient(ellipse at center, rgba(15, 23, 42, 0.42) 0%, rgba(15, 23, 42, 0.14) 52%, transparent 78%)"></div>
+                  </div>
+                  <div class="mt-4 flex items-center gap-2 opacity-90">
+                    <svg viewBox="0 0 24 24" fill="none" style="width:20px;height:20px" aria-hidden="true">
+                      <path d="M12 2C12 7.52285 16.4772 12 22 12C16.4772 12 12 16.4772 12 22C12 16.4772 7.52285 12 2 12C7.52285 12 12 7.52285 12 2Z" fill="#7c6be6" />
+                    </svg>
+                    <h1 class="text-xl font-semibold tracking-tight bg-gradient-to-r from-[#4A88F7] via-[#B865D6] to-[#E95C5A] bg-clip-text text-transparent">Hello, there</h1>
+                  </div>
+                </div>
+                <div class="space-y-4 px-2 pt-2 pb-1">
+                  <div class="w-full flex items-center gap-4 text-left py-1 text-[#111111]">
+                    <span class="w-[21px] h-[21px] shrink-0"></span>
+                    <span class="text-[16px] font-semibold tracking-[-0.01em] leading-snug">Create an image or sticker</span>
+                  </div>
+                  <div class="w-full flex items-center gap-4 text-left py-1 text-[#111111]">
+                    <span class="w-[21px] h-[21px] shrink-0"></span>
+                    <span class="text-[16px] font-semibold tracking-[-0.01em] leading-snug">Write or edit</span>
+                  </div>
+                </div>
+              </div>
+            </main>
+            <div class="px-3.5 pt-1.5 pb-[max(12px,env(safe-area-inset-bottom))] shrink-0 z-20 relative">
+              <div class="rounded-[30px] border px-2 py-1.5 flex items-end gap-1.5 bg-[#f4f4f5]/95 border-black/[0.06] shadow-[0_2px_14px_rgba(0,0,0,0.05)]">
+                <div class="w-9 h-9 rounded-full shrink-0 mb-0.5"></div>
+                <div class="flex-1 py-2 px-1 text-[15.5px] font-semibold leading-snug min-h-[38px] text-[#1f1f1f]/80">Ask Gemi AI</div>
+                <div class="flex items-center gap-1 shrink-0 mb-0.5">
+                  <div class="w-9 h-9 rounded-full"></div>
+                  <div class="w-9 h-9 rounded-full bg-[#1a56db]"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

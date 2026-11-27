@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ards-project/ard-spec/main/spec/schemas/ard-entry.schema.json",
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:ais-pre-pz6ep4h7uze56jw2ps4x66-264013010481.asia-southeast1.run.app:app:gemi-ai",
+      "displayName": "Gemi AI",
+      "type": "text/html",
+      "description": "Fast mobile-first AI assistant for real-time streaming chat, coding, debugging, interactive subject quizzes, and live voice conversations.",
+      "version": "1.0.0",
+      "url": "https://ais-pre-pz6ep4h7uze56jw2ps4x66-264013010481.asia-southeast1.run.app/",
+      "representativeQueries": [
+        "Ask Gemi AI a coding or debugging question",
+        "Generate an interactive subject quiz in chat",
+        "Start a real-time voice dialogue with Gemi AI"
+      ],
+      "tags": [
+        "ai-assistant",
+        "chat",
+        "coding",
+        "quiz",
+        "voice"
+      ],
+      "updatedAt": "2026-11-27T00:00:00Z",
+      "trustManifest": {
+        "identity": "https://ais-pre-pz6ep4h7uze56jw2ps4x66-264013010481.asia-southeast1.run.app",
+        "identityType": "https"
+      }
+    }
+  ]
+}
